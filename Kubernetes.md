@@ -68,8 +68,8 @@ Les alias sont definis dans `~/.kube/.context_aliases` :
 
 ```bash
 # Format : alias=contexte-complet
-dev=aks-blg-dev
-prd=aks-blg-prd
+dev=aks-org-cluster-dev
+prd=aks-org-cluster-prd
 staging=eks-staging-eu-west-1
 ```
 
@@ -77,7 +77,7 @@ Les alias sont utilises par `kube_switch` et `k` pour raccourcir les noms de con
 
 ```bash
 # Au lieu de :
-kube_switch aks-blg-dev
+kube_switch aks-org-cluster-dev
 
 # Utiliser :
 kube_switch dev
@@ -93,7 +93,7 @@ k dev
 kube_azure
 
 # Cluster specifique
-kube_azure blg-dev
+kube_azure dev
 
 # Liste des clusters configures
 kube_azure_list
@@ -108,8 +108,8 @@ Les clusters sont definis dans la configuration du module kube :
 
 ```zsh
 _KUBE_AZ_CLUSTERS=(
-    "blg-dev:sub-blg:rg-blg-dev:aks-blg-dev"
-    "blg-prd:sub-blg:rg-blg-prd:aks-blg-prd"
+    "dev:my-subscription:my-rg-dev:my-aks-dev"
+    "prd:my-subscription:my-rg-prd:my-aks-prd"
 )
 ```
 
